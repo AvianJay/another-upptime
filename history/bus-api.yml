@@ -1,7 +1,7 @@
 url: https://bus.avianjay.sbs/
-status: up
-code: 200
-responseTime: 636
-lastUpdated: 2026-11-29T17:40:05.614Z
+status: down
+code: 502
+responseTime: 3843
+lastUpdated: 2026-11-30T00:54:09.377Z
 startTime: 2025-11-01T19:39:18.169Z
 generator: Upptime <https://github.com/upptime/upptime>
