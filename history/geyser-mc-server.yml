@@ -1,7 +1,7 @@
 url: https://tw-proc.avianjay.sbs/geyser
-status: up
-code: 200
-responseTime: 171
-lastUpdated: 2026-12-12T09:16:17.364Z
+status: down
+code: 502
+responseTime: 152
+lastUpdated: 2026-12-16T18:30:29.524Z
 startTime: 2025-12-08T03:18:35.092Z
 generator: Upptime <https://github.com/upptime/upptime>
