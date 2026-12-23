@@ -1,7 +1,7 @@
 url: https://yeetest.avianjay.sbs/
-status: up
-code: 200
-responseTime: 761
-lastUpdated: 2026-12-22T12:02:06.476Z
+status: down
+code: 502
+responseTime: 547
+lastUpdated: 2026-12-23T14:06:06.933Z
 startTime: 2026-02-09T13:40:38.222Z
 generator: Upptime <https://github.com/upptime/upptime>
